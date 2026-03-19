@@ -67,7 +67,7 @@
             },
             {
               "name": "appid",
-              "value": "6f9f997a060c9d75b1cec8c8ee6cd7f8"
+              "value": YOUR_OPENWEATHER_API_KEY
             }
           ]
         },
